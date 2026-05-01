@@ -1,0 +1,4 @@
+PHP >= 7.4
+mysqli extension
+MySQL or MariaDB
+Web server (Apache / Nginx)

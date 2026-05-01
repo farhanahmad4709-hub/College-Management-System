@@ -1,0 +1,28 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# PHPStorm / IntelliJ
+.idea/
+
+# Logs
+*.log
+
+# Dependency directories
+vendor/
+
+# Environment / local configuration
+.env
+.env.local
+.env.*.local
+
+# Backup files
+*.bak
+*.tmp
+~*
+
+# Node modules (if any)
+node_modules/
+
+# Composer files
+composer.lock
